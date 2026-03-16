@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bullets",
+    "name": "summary \u00b7 bullets",
+    "prompt": "Summarize the following markdown note as a maximum of 7 concise bullet points. Focus on key ideas, decisions, and action items. Format as markdown bullets.",
+    "status": "active"
+  },
+  {
+    "id": "paragraph",
+    "name": "summary \u00b7 paragraph",
+    "prompt": "Summarize the following markdown note in a single paragraph of 140\u2013280 characters. Capture the essence and main takeaway.",
+    "status": "active"
+  },
+  {
+    "id": "sentiment",
+    "name": "sentiment analysis",
+    "prompt": "Analyze the emotional tone and sentiment of the following note. Return valid JSON only (no markdown fences) with these exact fields: overall_score (float 0-10), dominant_mood (string), energy_level (float 0-10), themes (array of strings), summary (string). Example: {\"overall_score\": 6.4, \"dominant_mood\": \"Determined \u00b7 Fatigued\", \"energy_level\": 4.5, \"themes\": [\"creative flow\"], \"summary\": \"...\"}",
+    "status": "active"
+  }
+]
